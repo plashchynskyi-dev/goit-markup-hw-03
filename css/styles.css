@@ -1,0 +1,203 @@
+body {
+    font-family: Roboto, sans-serif;
+    color: #434455;
+    background-color: #ffffff;
+    font-size: 16px;
+    line-height: 1.5;
+    font-weight: 400;
+    letter-spacing: 0.02em;
+    font-style: normal;
+
+}
+p {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 1.5;
+    letter-spacing: 0.02em;
+    color:#434455;
+}
+h2 {
+    font-weight: 700;
+    font-size: 36px;
+    line-height: 1.111;
+    letter-spacing: 0.02em;
+    color: #2E2F42;
+}
+h3 {
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 1.2;
+    letter-spacing: 0.02em;
+    color: #2E2F42;
+}
+ul {
+    list-style: none;
+}
+a {
+    text-decoration: none;
+}
+.logo-header {
+    font-family: Raleway;
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 1.167;
+    letter-spacing: 0.03em;
+    color: #2E2F42;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+.logo-top {
+    color: #4D5AE5;
+}
+.main-nav {
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 1.5;
+    letter-spacing: 0.02em;
+}
+.nav-link{
+    color: #2E2F42;
+    text-decoration: none;
+}
+.nav-link:hover {
+    color: #404BBF;
+}
+.nav-link:focus {
+    color: #404BBF;
+}
+.main-address {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 1.5;
+    letter-spacing: 0.02em;
+    font-style: normal;
+}
+.address-link {
+    color: #434455;
+    font-size: 16px;
+    line-height: 1.5;
+    font-weight: 400;
+    letter-spacing: 0.02em;
+    font-style: normal;
+    text-decoration: none;
+}
+.address-link:hover {
+    color: #404BBF;
+}
+
+.address-link:focus {
+    color: #404BBF;
+}
+.main-hero {
+    background-color: #2E2F42;
+}
+.main-hero-text {
+    font-family: Roboto;
+    font-weight: 700;
+    font-size: 56px;
+    line-height: 1.071;
+    letter-spacing: 0.02em;
+    color: #ffffff;
+    text-align: center;
+}
+.main-hero-button {
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 1.5;
+    letter-spacing: 0.04em;
+    color: #ffffff;
+    background-color: #4D5AE5;
+    cursor: pointer;
+}
+.main-hero-button:hover {
+    background-color: #404BBF;
+}
+.main-hero-button:focus {
+    background-color: #404BBF;
+}
+.team {
+    background-color: #F4F4FD;
+}
+.team-text{
+    text-align: center;
+    font-weight: 700;
+    font-size: 36px;
+    line-height: 1.111;
+    letter-spacing: 0.02em;
+    color: #2E2F42;
+}
+.employee-name{
+    text-align: center;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 1.2;
+    letter-spacing: 0.02em;
+    color: #2E2F42;
+    
+}
+.employee-profession {
+    text-align: center;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 1.5;
+    letter-spacing: 0.02em;
+    color: #434455;
+}
+.mark-guerrero {
+    background-color: #ffffff;
+
+}
+
+.tom-ford {
+    background-color: #ffffff;
+}
+
+.camila-garcia {
+    background-color: #ffffff;
+}
+
+.daniel-wilson {
+    background-color: #ffffff;
+}
+.portfolio-text {
+    text-align: center;
+}
+.service-name {
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 1.2;
+    letter-spacing: 0.02em;
+    color: #2E2F42;
+}
+
+.service-text {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 1.5;
+    letter-spacing: 0.02em;
+    color: #434455;
+}
+.footer{
+    background-color: #2E2F42;
+}
+.logo-footer {
+    font-family: Raleway;
+    font-weight: 700;
+    font-size: 18px;
+    line-height: 1.167;
+    letter-spacing: 0.03em;
+    color: #F4F4FD;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+.text-footer {
+    color: #F4F4FD;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 1.5;
+    letter-spacing: 0.02em;
+}
+
+.logo-bottom {
+    color: #4D5AE5;
+}
