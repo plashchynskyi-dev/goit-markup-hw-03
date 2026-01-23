@@ -6,15 +6,14 @@ body {
     line-height: 1.5;
     font-weight: 400;
     letter-spacing: 0.02em;
-    font-style: normal;
-
+        font-style: normal;
 }
 p {
     font-weight: 400;
     font-size: 16px;
     line-height: 1.5;
     letter-spacing: 0.02em;
-    color:#434455;
+    color: #434455;
 }
 h2 {
     font-weight: 700;
@@ -23,6 +22,7 @@ h2 {
     letter-spacing: 0.02em;
     color: #2E2F42;
 }
+
 h3 {
     font-weight: 500;
     font-size: 20px;
@@ -30,49 +30,99 @@ h3 {
     letter-spacing: 0.02em;
     color: #2E2F42;
 }
-ul {
-    list-style: none;
+ul,
+ol {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
 }
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+    margin: 0;
+}
+
 a {
     text-decoration: none;
 }
-.logo-header {
-    font-family: Raleway;
-    font-weight: 700;
-    font-size: 18px;
-    line-height: 1.167;
-    letter-spacing: 0.03em;
-    color: #2E2F42;
-    text-decoration: none;
-    text-transform: uppercase;
+
+.container {
+    max-width: 1158px;
+    padding: 0 15px;
+    margin: 0 auto;
 }
-.logo-top {
+
+.page-header {
+    border-bottom: 1px solid #e7e9fc;
+}
+
+.header-container {
+    display: flex;
+    align-items: center;
+}
+
+.header-nav {
+    display: flex;
+    align-items: center;
+}
+
+.logo {
+    font-family: Raleway, sans-serif;
+        font-weight: 700;
+        font-size: 18px;
+        line-height: 1.167;
+        letter-spacing: 0.03em;
+        color: #2E2F42;
+        text-decoration: none;
+        text-transform: uppercase;
+}
+
+.header-logo {
+    padding: 24px 0;
+    margin-right: 76px;
+}
+
+.header-logo .logo-top {
     color: #4D5AE5;
 }
-.main-nav {
+
+.nav-list {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.nav-link {
+    display: block;
+    padding: 24px 0;
     font-weight: 500;
     font-size: 16px;
     line-height: 1.5;
     letter-spacing: 0.02em;
+    color: #2e2f42;
 }
-.nav-link{
-    color: #2E2F42;
-    text-decoration: none;
-}
-.nav-link:hover {
-    color: #404BBF;
-}
-.nav-link:focus {
-    color: #404BBF;
-}
-.main-address {
+
+.contacts {
     font-weight: 400;
     font-size: 16px;
     line-height: 1.5;
     letter-spacing: 0.02em;
     font-style: normal;
+    margin-left: auto;
 }
-.address-link {
+
+.contacts-list {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.contacts-link {
     color: #434455;
     font-size: 16px;
     line-height: 1.5;
@@ -80,34 +130,58 @@ a {
     letter-spacing: 0.02em;
     font-style: normal;
     text-decoration: none;
-}
-.address-link:hover {
-    color: #404BBF;
+    display: block;
+    padding: 24px 0;
 }
 
-.address-link:focus {
-    color: #404BBF;
+.nav-link:hover,
+.nav-link:focus,
+.contacts-link:hover,
+.contacts-link:focus {
+    color: #404bbf;
 }
 .main-hero {
     background-color: #2E2F42;
+    padding-top: 188px;
+    padding-bottom: 188px;
+}
+.main-hero-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 32px;
 }
 .main-hero-text {
-    font-family: Roboto;
     font-weight: 700;
     font-size: 56px;
-    line-height: 1.071;
+    line-height: 1.07143;
     letter-spacing: 0.02em;
-    color: #ffffff;
     text-align: center;
+    color: #fff;
+    text-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.25);
+    max-width: 496px;
+    margin: auto;
+    padding-top: 0px;
+    padding-bottom: 0px;
 }
 .main-hero-button {
+    box-shadow: 0 4px 4px 0 rgba(0, 0, 0, 0.15);
+    background: #4d5ae5;
     font-weight: 500;
     font-size: 16px;
     line-height: 1.5;
     letter-spacing: 0.04em;
-    color: #ffffff;
-    background-color: #4D5AE5;
-    cursor: pointer;
+    color: #fff;
+    border-radius: 4px;
+    padding: 16px 32px;
+    width: 169px;
+    height: 56px;
+    border: none;
+    text-align: center;
+    white-space: nowrap;
+    display: block;
+    margin: 48px auto 0 auto;
 }
 .main-hero-button:hover {
     background-color: #404BBF;
@@ -201,3 +275,4 @@ a {
 .logo-bottom {
     color: #4D5AE5;
 }
+
