@@ -289,6 +289,7 @@ a {
 }
 .border-team {
     padding: 32px 16px;
+    
 }
 .employee-name{
     text-align: center;
@@ -297,6 +298,7 @@ a {
     line-height: 1.2;
     letter-spacing: 0.02em;
     color: #2E2F42;
+    margin-bottom: 8px;
     
 }
 .employee-profession {
