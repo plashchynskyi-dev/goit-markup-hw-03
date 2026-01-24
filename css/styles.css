@@ -15,6 +15,9 @@ p {
     letter-spacing: 0.02em;
     color: #434455;
 }
+img { 
+    display: block; max-width: 100%; 
+}
 h2 {
     font-weight: 700;
     font-size: 36px;
@@ -351,6 +354,10 @@ a {
     border-right: 1px solid #e7e9fc;
     padding: 32px 16px;
     width: 360px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+
 }
 .service-name {
     font-weight: 500;
