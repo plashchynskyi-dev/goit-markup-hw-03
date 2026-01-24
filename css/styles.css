@@ -331,8 +331,7 @@ a {
     justify-content: center;
     flex-wrap: wrap;
     list-style: none;
-    padding: 0;
-    margin: 0;
+    padding-bottom: 120px;
     column-gap: 24px;
     row-gap: 48px;
 }
@@ -368,8 +367,12 @@ a {
 
 .footer{
     background-color: #2E2F42;
+    padding: 100px 0;
 }
+
 .logo-footer {
+    display: block;
+    margin-bottom: 16px;
     font-family: Raleway;
     font-weight: 700;
     font-size: 18px;
@@ -385,6 +388,8 @@ a {
     font-size: 16px;
     line-height: 1.5;
     letter-spacing: 0.02em;
+    text-align: left;
+    width: 264px;
 }
 
 .logo-bottom {
